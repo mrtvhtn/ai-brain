@@ -1,0 +1,8 @@
+{
+  "name": "wild-cloud-24ff",
+  "main": "worker.js",
+  "compatibility_date": "2024-12-01",
+  "ai": {
+    "binding": "AI"
+  }
+}
